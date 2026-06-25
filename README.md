@@ -17,31 +17,11 @@ The project performs pixel-wise lane segmentation from road-scene images and ext
 - Lane overlay visualization
 - IoU, Precision, Recall, F1 and Dice evaluation
 
-## Dataset
-
-- TuSimple Lane Dataset
-- 10,000+ annotated road images
-
-## Models
-
-- U-Net
-- DeepLabV3 (planned)
-
-## Metrics
-
-| Metric | Score |
-|----------|----------|
-| IoU | TBD |
-| Precision | TBD |
-| F1 Score | TBD |
-
 ## Roadmap
 
 - [x] Dataset preparation
 - [x] Augmentation pipeline
 - [x] U-Net training
-- [ ] DeepLabV3 comparison
-- [ ] Real-time video inference
 
 ## Results
 
