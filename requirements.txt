@@ -1,0 +1,9 @@
+torch
+torchvision
+opencv-python
+albumentations
+numpy
+matplotlib
+tqdm
+Pillow
+PyYAML
